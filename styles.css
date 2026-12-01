@@ -232,6 +232,9 @@
 .gift-account dd{font-family:Baskerville,'Baskerville Old Face',Georgia,serif;font-size:17px;margin:0;text-align:right;color:#354032}
 @media(max-width:600px){.gifts{padding:80px 28px 90px}.gift-title{font-size:44px}.gift-text{font-size:17px}.gift-account{padding:6px 20px}}
 .gift-account dd{display:flex;align-items:center;justify-content:flex-end;gap:8px}
+.gift-registry{display:flex;align-items:center;justify-content:center;gap:18px;margin:38px 0 0;font-family:'Cinzel','Trajan Pro',Georgia,serif;font-size:14px;letter-spacing:.17em;text-transform:uppercase;color:#5a6340}
+.gift-registry span:nth-child(2){font-family:Baskerville,Georgia,serif;font-size:20px;line-height:1;letter-spacing:0;color:#35403255}
+@media(max-width:600px){.gift-registry{gap:12px;font-size:12px;letter-spacing:.13em}}
 .copy-btn{flex:none;display:inline-grid;place-items:center;width:34px;height:34px;padding:0;border:0;border-radius:50%;background:transparent;color:#5a6340;cursor:pointer;-webkit-tap-highlight-color:transparent;transition:background .2s,color .2s}
 .copy-btn:hover,.copy-btn:focus-visible{background:#5a634014}
 .copy-btn svg{grid-area:1/1;transition:opacity .2s,transform .25s}
